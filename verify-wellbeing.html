@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Verify Medicine | DawaaiSpot</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#f4f7fb;
+}
+
+/* Navbar */
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    background:white;
+    box-shadow:0 2px 15px rgba(0,0,0,.08);
+}
+
+.logo{
+    font-size:42px;
+    font-weight:800;
+}
+
+.blue{
+    color:#0066ff;
+}
+
+.green{
+    color:#00c896;
+}
+
+.menu{
+    display:flex;
+    gap:30px;
+    list-style:none;
+}
+
+.menu a{
+    text-decoration:none;
+    color:#334155;
+    font-weight:600;
+}
+
+/* Main Section */
+
+.verify-section{
+    padding:70px 8%;
+}
+
+.verify-card{
+    max-width:900px;
+    margin:auto;
+    background:white;
+    border-radius:25px;
+    padding:50px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+/* Loader */
+
+.loader{
+    width:90px;
+    height:90px;
+    margin:0 auto 25px;
+    border:8px solid #e5e7eb;
+    border-top:8px solid #00c896;
+    border-radius:50%;
+    animation:spin 1s linear infinite;
+}
+
+@keyframes spin{
+    100%{
+        transform:rotate(360deg);
+    }
+}
+
+.verify-header{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.verify-header h1{
+    font-size:46px;
+    color:#1e293b;
+    margin-bottom:15px;
+}
+
+.verify-header p{
+    color:#64748b;
+    font-size:18px;
+}
+
+/* Medicine Box */
+
+.medicine-box{
+    background:#f8fafc;
+    border-left:6px solid #00c896;
+    padding:25px;
+    border-radius:15px;
+    margin-bottom:30px;
+}
+
+.medicine-box h2{
+    color:#0066ff;
+    margin-bottom:15px;
+}
+
+.medicine-box p{
+    margin-bottom:10px;
+    color:#475569;
+    font-size:17px;
+}
+
+/* Status Box */
+
+.status-box{
+    background:#eef7ff;
+    padding:30px;
+    border-radius:15px;
+    margin-bottom:30px;
+}
+
+.status-box h3{
+    color:#0066ff;
+    margin-bottom:20px;
+}
+
+.status-item{
+    margin-bottom:15px;
+    font-size:17px;
+    color:#334155;
+}
+
+/* Success Box */
+
+.success-box{
+    background:#dcfce7;
+    padding:25px;
+    border-radius:15px;
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.success-box h2{
+    color:#166534;
+    margin-bottom:10px;
+}
+
+.success-box p{
+    color:#166534;
+}
+
+/* Continue Button */
+
+.continue-btn{
+    display:block;
+    width:320px;
+    max-width:100%;
+    margin:auto;
+    text-align:center;
+    text-decoration:none;
+    background:#0066ff;
+    color:white;
+    padding:18px;
+    border-radius:12px;
+    font-size:18px;
+    font-weight:700;
+    transition:.3s;
+}
+
+.continue-btn:hover{
+    background:#0052cc;
+}
+
+/* Footer */
+
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:35px;
+    margin-top:50px;
+}
+
+footer h3{
+    margin-bottom:10px;
+}
+
+@media(max-width:768px){
+
+.menu{
+    display:none;
+}
+
+.verify-header h1{
+    font-size:34px;
+}
+
+.verify-card{
+    padding:30px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<nav class="navbar">
+
+<div class="logo">
+<span class="blue">Dawaai</span><span class="green">Spot</span>
+</div>
+
+<ul class="menu">
+<li><a href="index.html">Home</a></li>
+<li><a href="search.html">Search</a></li>
+<li><a href="linked-chemists.html">Chemists</a></li>
+<li><a href="contact.html">Contact</a></li>
+ <li><a href="about.html">About Us</a></li>
+</ul>
+
+</nav>
+
+<section class="verify-section">
+
+<div class="verify-card">
+
+<div class="loader"></div>
+
+<div class="verify-header">
+
+<h1>Verifying Availability</h1>
+
+<p>
+Checking medicine stock with nearby partner chemists...
+</p>
+
+</div>
+
+<!-- WELLBEING PHARMACY DETAILS -->
+
+<div class="medicine-box">
+
+<h2>Medicine Details</h2>
+
+<p><strong>Medicine:</strong> Dolo 650</p>
+
+<p><strong>Nearby Pharmacy:</strong> Wellbeing Pharmacy</p>
+
+<p><strong>Distance:</strong> 0.8 km</p>
+
+<p><strong>Estimated Delivery:</strong> 35 Minutes</p>
+
+<p><strong>Status:</strong> ✅ Available</p>
+
+</div>
+
+<div class="status-box">
+
+<h3>Verification Progress</h3>
+
+<div class="status-item">
+📱 WhatsApp verification request sent
+</div>
+
+<div class="status-item">
+✅ Wellbeing Pharmacy confirmed stock
+</div>
+
+<div class="status-item">
+🚚 Delivery partner available
+</div>
+
+<div class="status-item">
+🔒 Medicine temporarily reserved
+</div>
+
+</div>
+
+<div class="success-box">
+
+<h2>Medicine Verified Successfully</h2>
+
+<p>
+Your medicine is available at Wellbeing Pharmacy and has been reserved for the next 15 minutes.
+</p>
+
+</div>
+
+<a href="reserve.html" class="continue-btn">
+Continue To Patient Details →
+</a>
+
+</div>
+
+</section>
+
+<footer>
+
+<h3>
+<span class="blue">Dawaai</span>
+<span class="green">Spot</span>
+</h3>
+
+<p>Hyperlocal Medicine Discovery Platform</p>
+
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Search Medicine | DawaaiSpot</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+/* Search Page Specific */
+
+.search-page{
+
+    min-height:80vh;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    padding:50px 20px;
+}
+
+.search-page h1{
+
+    font-size:48px;
+
+    margin-bottom:15px;
+
+    text-align:center;
+}
+
+.search-page p{
+
+    color:#64748b;
+
+    margin-bottom:40px;
+
+    text-align:center;
+}
+
+.search-container{
+
+    width:100%;
+    max-width:800px;
+
+    display:flex;
+
+    gap:10px;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+}
+
+.search-container input{
+
+    flex:1;
+
+    min-width:300px;
+
+    padding:18px;
+
+    border:none;
+
+    border-radius:15px;
+
+    box-shadow:
+    0 5px 15px rgba(0,0,0,0.08);
+
+    font-size:16px;
+}
+
+.search-container button{
+
+    padding:18px 30px;
+
+    border:none;
+
+    border-radius:15px;
+
+    background:#0066ff;
+
+    color:white;
+
+    cursor:pointer;
+
+    font-weight:600;
+}
+
+.search-container button:hover{
+
+    background:#0052cc;
+}
+
+.popular-medicines{
+
+    margin-top:60px;
+
+    text-align:center;
+}
+
+.medicine-tags{
+
+    display:flex;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+    gap:15px;
+
+    margin-top:20px;
+}
+
+.tag{
+
+    padding:12px 20px;
+
+    background:white;
+
+    border-radius:30px;
+
+    box-shadow:
+    0 5px 12px rgba(0,0,0,0.08);
+
+    font-weight:500;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+<nav class="navbar">
+
+    <div class="logo">
+        <span class="blue">Dawaai</span>
+        <span class="green">Spot</span>
+    </div>
+
+    <ul class="menu">
+
+        <li><a href="index.html">Home</a></li>
+
+        <li><a href="linked-chemists.html">Chemists</a></li>
+
+        <li><a href="chemist-registration.html">Partner</a></li>
+
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="about.html">About Us</a></li>
+
+    </ul>
+
+</nav>
+
+<!-- Search Section -->
+
+<section class="search-page">
+
+    <h1>
+        Search Medicines Near You
+    </h1>
+
+    <p>
+        Find rare and urgent medicines from nearby chemists instantly.
+    </p>
+
+    <form action="results.html">
+
+        <div class="search-container">
+
+            <input
+            type="text"
+            name="medicine"
+            placeholder="Search medicine e.g. Dolo 650">
+
+            <button type="submit">
+                Search
+            </button>
+
+        </div>
+
+    </form>
+
+    <div class="popular-medicines">
+
+        <h2>
+            Popular Searches
+        </h2>
+
+        <div class="medicine-tags">
+
+            <div class="tag">Dolo 650</div>
+
+            <div class="tag">Paracetamol</div>
+
+            <div class="tag">Crocin</div>
+
+            <div class="tag">Azithromycin</div>
+
+            <div class="tag">Cetirizine</div>
+
+            <div class="tag">ORS</div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Footer -->
+
+<footer>
+
+    <h3>
+        <span class="blue">Dawaai</span>
+        <span class="green">Spot</span>
+    </h3>
+
+    <p>
+        Search • Reserve • Deliver
+    </p>
+
+</footer>
+
+</body>
+</html>

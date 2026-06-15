@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Medicine Results | DawaaiSpot</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+.results-page{
+    padding:60px 8%;
+    min-height:80vh;
+    background:#f7fafc;
+}
+
+.results-header{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.results-header h1{
+    font-size:48px;
+    color:#1e293b;
+    margin-bottom:10px;
+}
+
+.results-header p{
+    color:#64748b;
+}
+
+.result-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:25px;
+}
+
+.result-card{
+    background:white;
+    padding:25px;
+    border-radius:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.result-card:hover{
+    transform:translateY(-5px);
+}
+
+.result-card h2{
+    font-size:24px;
+    margin-bottom:15px;
+    color:#0f172a;
+}
+
+.info{
+    margin-bottom:10px;
+    color:#475569;
+}
+
+.available{
+    color:#00c896;
+    font-weight:700;
+}
+
+.reserve-btn{
+    display:inline-block;
+    margin-top:15px;
+    padding:12px 24px;
+    background:#0066ff;
+    color:white;
+    text-decoration:none;
+    border-radius:10px;
+    font-weight:600;
+}
+
+.reserve-btn:hover{
+    background:#0052cc;
+}
+
+.search-again{
+    text-align:center;
+    margin-top:50px;
+}
+
+.search-again a{
+    display:inline-block;
+    text-decoration:none;
+    color:white;
+    background:#00c896;
+    padding:14px 28px;
+    border-radius:10px;
+    font-weight:600;
+}
+
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:35px;
+    margin-top:60px;
+}
+
+footer p{
+    margin-top:10px;
+    color:#cbd5e1;
+}
+
+</style>
+
+</head>
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+
+    <div class="logo">
+        <span class="blue">Dawaai</span>
+        <span class="green">Spot</span>
+    </div>
+
+    <ul class="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="search.html">Search</a></li>
+        <li><a href="chemist-registration.html">Partner With Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="about.html">About Us</a></li>
+    </ul>
+
+</nav>
+
+<!-- RESULTS -->
+
+<section class="results-page">
+
+    <div class="results-header">
+
+        <h1>Medicine Found</h1>
+
+        <p>
+            Showing nearby chemists with available stock.
+        </p>
+
+    </div>
+
+    <div class="result-grid">
+
+        <div class="result-card">
+
+            <h2>Wellbeing Pharmacy</h2>
+
+            <p class="info">📍 Distance: 0.8 km</p>
+
+            <p class="info">🚚 Delivery: 35 mins</p>
+
+            <p class="available">✅ In Stock</p>
+
+          <a href="verify-wellbeing.html" class="reserve-btn">
+    Reserve Medicine
+</a>
+        </div>
+
+        <div class="result-card">
+
+            <h2>LifeCare Pharmacy</h2>
+
+            <p class="info">📍 Distance: 1.4 km</p>
+
+            <p class="info">🚚 Delivery: 45 mins</p>
+
+            <p class="available">✅ In Stock</p>
+<a href="verify-lifecare.html" class="reserve-btn">
+    Reserve Medicine
+</a>
+
+        </div>
+
+        <div class="result-card">
+
+            <h2>Chawla Medical Store</h2>
+
+            <p class="info">📍 Distance: 2.2 km</p>
+
+            <p class="info">🚚 Delivery: 55 mins</p>
+
+            <p class="available">✅ In Stock</p>
+
+          <a href="verify-chawla.html" class="reserve-btn">
+    Reserve Medicine
+</a>
+
+        </div>
+
+    </div>
+
+    <div class="search-again">
+
+        <a href="search.html">
+            Search Another Medicine
+        </a>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <h3>
+        <span class="blue">Dawaai</span>
+        <span class="green">Spot</span>
+    </h3>
+
+    <p>
+        Hyperlocal Medicine Discovery Platform
+    </p>
+
+</footer>
+
+</body>
+</html>
